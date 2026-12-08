@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-xsf",
   "workflow": "Crawler",
-  "run_id": "44624684663",
+  "run_id": "47978706602",
   "run_attempt": "1",
-  "source_revision": "09e1342c40c405612f1fb5ee8b3610473e9b0e4d",
+  "source_revision": "0683758b0ed32a1957724b157e71f3564885d5b2",
   "crawler": "bundle exec ruby crawler.rb",
-  "crawled_at": "2026-11-19T22:03:24Z"
+  "crawled_at": "2026-12-08T03:26:51Z"
 }
