@@ -1,11 +1,11 @@
 {
   "version": 1,
   "index": "index-v2",
-  "sha256": "d80d04b2c89e0577fbde7aa0be28c78c9523a7dbd55fce98dbc0dd40e9a31302",
-  "bytes": 2940,
-  "count": 523,
-  "generated": "2026-11-13T20:49:51Z",
-  "source_revision": "e26d68eebb9cb6be7705655b16f3635cf78736fb",
-  "run_id": "43504958581",
+  "sha256": "bdef08ca9565d59895aa013af2420d59261ab50349fd496d5fe1fee91cda364d",
+  "bytes": 183,
+  "count": 0,
+  "generated": "2026-12-24T19:53:51Z",
+  "source_revision": "d0def0e3293dd89884fd71b0ed2d54ac1d0eacb1",
+  "run_id": "51656410834",
   "repository": "relaton/relaton-data-xsf"
 }
