@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-xsf",
   "workflow": "Crawler",
-  "run_id": "51991637534",
+  "run_id": "52154591464",
   "run_attempt": "1",
-  "source_revision": "0f793dd675348ac581df9b5f9596dc9041de1c3b",
+  "source_revision": "da7400aaf2b7ffd1edd1498afc1fab2ebd17b79b",
   "crawler": "bundle exec relaton-fetch xsf",
-  "crawled_at": "2026-12-26T18:45:04Z"
+  "crawled_at": "2026-12-27T18:47:06Z"
 }
